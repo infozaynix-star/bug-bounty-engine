@@ -1394,7 +1394,9 @@
       "c6755aa20a1f6ff6bba1710f7ca0c417da5edf7f",
       "647f66fc0db2f89e013ab18e8b1d62006bed554c",
       "df6c18a296cc74e3c5ccca527194453386747af0",
-      "98f12970c4812c39daf4e0d6becbcdd07996c565"
+      "98f12970c4812c39daf4e0d6becbcdd07996c565",
+      "4620aa9c0076a441678aab8d5712f01533db028a",
+      "d8254ff6ebca1e7e13a6ac94e2c4e714ae6ec378"
     ],
     "Automattic/agents-manager": [
       "cc34c7181adf68a6100b83919021c43f2919b428",
@@ -8747,7 +8749,9 @@
       "19d80a65755682657df73bbe6c299aa6110ff422",
       "7fa80cd4e6c335e04eb4b4c208f9ddb59a0ff326",
       "87c727aea637dde5ea02a9e9d4bf48b9162266df",
-      "9aedc42d072b0b9ff27062701047ea8c9e46b86d"
+      "9aedc42d072b0b9ff27062701047ea8c9e46b86d",
+      "6cf885549ca44f01ee6d2c01e077b7b814896af4",
+      "20480dc3556001577e71f84cd01030e3d52153f6"
     ],
     "Automattic/interpolate-components": [
       "fd0bebbdf81450e14df64b888f724335cd51ce2f",
@@ -31991,7 +31995,11 @@
       "ff418a509f7aaee22b25c3f68d86657dd904dce8",
       "06fba693eba18c6c2c4003e46eb2c33f210f9d6f",
       "d102fe0a45af98c2de874078e89d8e6791c1deba",
-      "e55c929d050b50269cb73f6a6d160ce3c480e577"
+      "e55c929d050b50269cb73f6a6d160ce3c480e577",
+      "186f058b7c5be83808e64cd7cf66b5b69a33fa56",
+      "a910bcc94372535bf32d77080e068896ede16809",
+      "7f39111f0b379ccec6d43d64dd871af9bbf4553c",
+      "849e5ad07612726225ab6b1cf67ae9c6ece05610"
     ],
     "Automattic/studio-demo-site-companion": [
       "052cc68a7a098041bea00c0241b0407b5bc4b41e",
@@ -32062,7 +32070,10 @@
       "ce09bd6357b9834396bafc76df77495efaa1daec",
       "a90c8fb95b2a9ea7292ce714867d3c9c7cf43884",
       "ef2be55aa2aaa271fe2cda5dcedb57b49dd03566",
-      "f78ab6c81a294dad2ca121810e4662cd35d66feb"
+      "f78ab6c81a294dad2ca121810e4662cd35d66feb",
+      "0e3d5f0ff5d046f17699cf0ccfa9222b1587f4a6",
+      "e07ccdd80205120c258133732d34b2cb429cb314",
+      "e046750778361ec20f567ae5ebe1afc436615903"
     ],
     "Automattic/studio-write": [
       "f62643cb57852362bb48bca316cde74dc4ffde94",
@@ -37928,7 +37939,9 @@
       "3128d5cc13a01342590c32652e5b1ad6cf5eb50c",
       "365429b5b1d5fb1c97b80fe37f1bbe1a444a3e84",
       "caf8d6ff35d65d3bb08d0a98770ee8c9415c0c20",
-      "95aa0fd383abd0e6b34d48f64f7534f2aadd93ce"
+      "95aa0fd383abd0e6b34d48f64f7534f2aadd93ce",
+      "62b78513be2fdf6275a5437ff9e2775d55b9e87e",
+      "4076d160bbbf236664b72793b8e4d1c847792a58"
     ],
     "brave/adblock-lists-mirror": [
       "337ff7a785a3a7c56716917151ce817c68965148",
@@ -38978,7 +38991,10 @@
       "efa48a1552755a51b588b9a42998efad685f8d4f",
       "4760e2af3dc2b57220bb21f70fa26e9973aa71d5",
       "c6d883b7d2c8514a7fa85d1952a0330eeb3985f1",
-      "4280a7c218efd72eb03b41309fa280f3548f9761"
+      "4280a7c218efd72eb03b41309fa280f3548f9761",
+      "d860a29cad123e74688d4aa0ba88004c631de080",
+      "1c2d11c9e36b020d61dcabd5f90639e638634147",
+      "9c9812730b8759f507f89e0da02c09243ee1cc30"
     ],
     "brave/brave-core-crx-packager": [
       "79a7865bf77f3c3d08c79ba407961c802b4ec582",
@@ -40911,7 +40927,12 @@
       "8bb33648adbe824cf800f4c42189f7f928ddbca9",
       "e9602824abb6fb783a44af60478ef9d297acff1e",
       "8aaeb9cb3c75ef357c324560fa5672cc3ce8b849",
-      "433d64c652888b73cea8b15107515415b3e956f3"
+      "433d64c652888b73cea8b15107515415b3e956f3",
+      "647432ec5c924f3fe7769a84b0bdc1a4dae10f9c",
+      "aa339a3a428bf4fbbd68d9939482c958d3c3a32f",
+      "3236fcc4c2a161fd31108ec54cf5a3ea073d0966",
+      "249d91711e6dc827a5d75f9bc103e618a1ee8c21",
+      "adb77cbf2efa3a560f25059c57ce62ee2d68bfdc"
     ],
     "brave/chromium-releases": [
       "21ea0d3c72cbd02264b2d5096d2bd709fc802b20",
