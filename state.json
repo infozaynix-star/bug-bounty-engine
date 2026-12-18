@@ -1635,7 +1635,8 @@
       "6f3aa1382e87aeda172a6cf65283eef35cf675ff",
       "a68f55af3fae1534de267ca9b0ae6dff3313ffb7",
       "99d4b4e958e25bcb2a8171858f1184fc2b6ee745",
-      "b0a0fe4762e629f1ae57db008a5bff85757b7428"
+      "b0a0fe4762e629f1ae57db008a5bff85757b7428",
+      "74df0ddf0b6f216dc2ae37308a6e694d2890dc76"
     ],
     "Automattic/aggregator": [
       "89bff3bcc0f58729398d4f2ae8a32159d8fa9d3f",
@@ -2149,7 +2150,8 @@
       "f8eeb4c2a67f1ca459c11e88c0bc153df922f7b7",
       "05a51f321a5db447068722021ec312a244e4c5dd",
       "fd9f68dd47f872ac9ceafffa51c2a1046d70cf2d",
-      "763f700683b1bfe38dd439cb047a89aa1f3c25ef"
+      "763f700683b1bfe38dd439cb047a89aa1f3c25ef",
+      "1143a81c82af35bb107444237e07ab8f9adeb149"
     ],
     "Automattic/automattic-mobile-support": [
       "93f3b980f20126d2c4180ea2554ad814571d0546",
@@ -3383,7 +3385,12 @@
       "40a97e73c4fe2427135103ed8b9f83dc6f2b1f05",
       "3e9be00aa2982afd807608a1e306ce4a8653e8d0",
       "37d32770b400d66cdf4dd4d43f2cf260d1b03ef7",
-      "7b53c70187c94812cfeb7b461fd26d09083d13f6"
+      "7b53c70187c94812cfeb7b461fd26d09083d13f6",
+      "fbc36c2f3af0e272ccc4898760fc648a067c410a",
+      "4d560d9ca0c6c8c921f09e367118a364f0e42629",
+      "b3fddc17fbc5c68379859b4b33e6a72836e3633c",
+      "18d749015b26ee489ac63866b69ea0013c527fc3",
+      "d8efabd9b0138bc1d6505af9ad09b7b8049d79fb"
     ],
     "Automattic/blocks-engine-php-transformer": [
       "23cc29f2da29df5adf7863b71d713252bd232c46",
@@ -4374,7 +4381,12 @@
       "9d30d4b7da33ff19e4be3d4106d6411854f12e15",
       "f1aa7fd64915d3c9ab0fab7efa61b4f6032235fa",
       "8353c7360a12d6308b213b5629d05b25aa8d8305",
-      "45704f0bb9da6ce5a82d67d68aa67bc681fb2cbd"
+      "45704f0bb9da6ce5a82d67d68aa67bc681fb2cbd",
+      "641243ea02aadf295865c82b8821a5e0ddaf9a70",
+      "4d07d510c558555be6bb1cc4b11d0dfc8928ca9b",
+      "faef0151a6a1813c3cd3d383d01b1f8f33c3ac6c",
+      "7d82dde2ef86aa63c647bd3ba53363546cdcee24",
+      "efcc6858f8bec91121582f9b6705f000396ed077"
     ],
     "Automattic/blocks-everywhere": [
       "1857fcca96989bc58c57db05a70712c2dba0e0df",
@@ -4852,7 +4864,8 @@
       "2a765fe82963b1d6bd9a0c8d2e43b04c053b3a25",
       "c411e5f3bec085b92d92843ef66094d681cef37b",
       "2a2b8a2dafce413aae62644f78ac9e99c3af30d5",
-      "82c8c7259f82aef4b19d431e801e652dc5cf0b35"
+      "82c8c7259f82aef4b19d431e801e652dc5cf0b35",
+      "112b2db7dfe27026f2af700fc1269d243535f8d5"
     ],
     "Automattic/chat.a8c.com": [
       "d72c8f663307e4c9e9e90e3df88fc3bd20848125",
@@ -5625,7 +5638,8 @@
       "8a85f33fb14ef680a484db384dc6a80e6dfa22ec",
       "21b7ce5b0443caf23fb19b8775b5a60bd2c0163f",
       "803e6c102795b3ca5d65488c7f64d81ea89b624b",
-      "4431aa67a6d2b8501e45d53437f709d3712f14ca"
+      "4431aa67a6d2b8501e45d53437f709d3712f14ca",
+      "b12b7772fc1fc665625b644d2bf601ce9091087b"
     ],
     "Automattic/cortext-website": [
       "226e8428e12230f9a4abf7f2ac8af96c2f5a7268",
@@ -7173,7 +7187,9 @@
       "fa44900eec30574a5e6046134dab355948297c9e",
       "177e6f85ea5453d36bd43f33dbaa5c2709dda274",
       "7705525b4a1fa3b3f182e71fe487d1688da640dd",
-      "acd88c4ab8629e1953b6b97f71a7ea181f37f7b1"
+      "acd88c4ab8629e1953b6b97f71a7ea181f37f7b1",
+      "a9076b1ca243ba00db2e0de1ba42a78f5d503a60",
+      "83c5d8d5ceed267617cba4e9f224c45a2e90a933"
     ],
     "Automattic/dp-style-guide": [
       "083514effd6b94d3f9c2a59d82e645cc311b4af8",
@@ -8329,7 +8345,8 @@
       "9a5a433640eae1cfe9ecb4b3feabd164001c4f9d",
       "f41a1af96470396e4e42eb2e4f08d1ec23c5d4c4",
       "d832e56f957484ca8b87f5ca9c60c6032a373bc5",
-      "d4e07288f71c5037476633f2da0390523e5d9c1d"
+      "d4e07288f71c5037476633f2da0390523e5d9c1d",
+      "3801bcfbe14b6a303b0746e1c279d48e94c04671"
     ],
     "Automattic/gutenberg-ramp": [
       "7d2d91e482074c3b27be1b0c40747ee9a24909ab",
@@ -9874,7 +9891,12 @@
       "f9bda46072c89ddad9f423526ed16f36ee7b92e5",
       "8ce7fb13cc07a787f757650428b4bdb0bac7ef2b",
       "7594a7230f83c6c5fc1142463130158ffa6601d0",
-      "bd7365af6ea0c0dcfac42a30cd3c88b9b474e2aa"
+      "bd7365af6ea0c0dcfac42a30cd3c88b9b474e2aa",
+      "371bc651d18a7e58ddb16985080eac282631aff7",
+      "47f126baf1d0d28ca8fcb8b23a0461db7e75ee73",
+      "94ebdfc513ca4075917cbe012622beee070c4b03",
+      "196e55b7c3001b42eb7c15164844cc96f19952c7",
+      "f13fe86b4b6879d24ffef74d3271c6230fcb0fed"
     ],
     "Automattic/jetpack-a8c-mc-stats": [
       "5e7f8613a1aca06564f517a1f3567dba1441ed06",
@@ -9966,7 +9988,8 @@
       "7821e18945e7c1ac8497eed43a0927cd300b798b",
       "861481abe8d9747adc896c1e66cc0d4436834a5e",
       "cf2f4b159f2c26c8cb309e08f9b2f8f7a10f25d2",
-      "698f6b9b2c072308a302e467d21e8384c9dc647b"
+      "698f6b9b2c072308a302e467d21e8384c9dc647b",
+      "8bf005ef193a1450e679bac057c8fc81ca5c8c2f"
     ],
     "Automattic/jetpack-action-bar": [
       "b42032909ac605cb0d1f2ead1e3477558ccf05e9",
@@ -10131,7 +10154,9 @@
       "1b6ec562839f3f4673cae11c1f968515ced473e6",
       "86eaaffebe068632c1aea1fa12ad83424788ce0f",
       "4a0e6d787535c86aa50cb2b378d1254bf6a6ac77",
-      "b1f87feb246accfcb5db3b80ca4bd3edfd47f4af"
+      "b1f87feb246accfcb5db3b80ca4bd3edfd47f4af",
+      "b397d2bb64a45f3677a7cd71d344af11f82169d2",
+      "fc094fdd4b1f549d34c738cb5811c63b643beed8"
     ],
     "Automattic/jetpack-addons": [
       "a3c1bbfc2b4636c27c30a42c4d62cbed401ca335",
@@ -10370,7 +10395,8 @@
       "f405698ac7a21ba6c8b55a68c55cd2719fd0ada0",
       "7dda30fe532dffcd681d0cd72a2a518a8485bbab",
       "c31195ddd0bf5aa888221cb81475a2474686b304",
-      "e658f496413ed2a054b996f89299ff2927735ce9"
+      "e658f496413ed2a054b996f89299ff2927735ce9",
+      "f469e8e92b450224bb9071492971b8d984da448c"
     ],
     "Automattic/jetpack-ai-client": [
       "8d38bdbccbe09afb30245ae89cf7f1bbcd4dd9b3",
@@ -10481,7 +10507,8 @@
       "e2c185c44e5cf460dbfd8b4f69a7a7c6a4afccbd",
       "bf269d40bd221ffbd6155e250d7dfa10122a70d5",
       "1d4188e95690cb21c084f4f5d2d69648570a55f9",
-      "f037ce408919fd5cf2c97999cd9b9e879fb3a359"
+      "f037ce408919fd5cf2c97999cd9b9e879fb3a359",
+      "3265d13ae39643cb7ad457f084a7c8a86893906a"
     ],
     "Automattic/jetpack-analytics": [
       "ce7adf4cf4af82498cb9f743cd7a787cad01a8b0",
@@ -10851,7 +10878,9 @@
       "4e6e23601acd14b5a56876d85c0afb115c4c9bfd",
       "5f5363d75db02dfea4a41c4eb7ed433b43865fec",
       "a94a4a8a7dd9130250107a021f21dd5c364bdc4a",
-      "53e0cf72c3ec2d7500c872d6156293239747ab27"
+      "53e0cf72c3ec2d7500c872d6156293239747ab27",
+      "d32ddef832c6d9aa196342c3269073f338df9013",
+      "8276518672306656f66a25ee5452908d69311a6a"
     ],
     "Automattic/jetpack-backup-helper-script-manager": [
       "0007568c444e22ae56ccb91261dfb349a1aeb067",
@@ -11365,7 +11394,9 @@
       "3948fce86f2181edadc0321b3bd3cf831cc5ce79",
       "3b8bc4d4a7a467f18be52b3269da930b4dd1abde",
       "da353ecd3bf9af5d1b91b372d19cf8dec219f8b2",
-      "f8691f80e6baad3700ced9702ba8d95ad79c88b9"
+      "f8691f80e6baad3700ced9702ba8d95ad79c88b9",
+      "008d5035924696a2e4cbba5cd15e763d14cc9c93",
+      "971858a8e20655487015b6a2fb5a76ea1ec8458f"
     ],
     "Automattic/jetpack-base-styles": [
       "8341441403a5fb5c05685aadc01d99f6fcc9efd7",
@@ -11617,7 +11648,8 @@
       "41dc05f3fd721724bdeb4ca90213157ee7fef325",
       "7815356709e87759e9078aae3454678cba66bf7c",
       "a37c6bb4b43e6f3b921988fb69932f573c4ea502",
-      "31666c5e6a9913e3f153145ed9d10747a9b83981"
+      "31666c5e6a9913e3f153145ed9d10747a9b83981",
+      "3a5673c03e9be03e1e62e61dcfe856e78965292e"
     ],
     "Automattic/jetpack-blocks": [
       "ecaa43eb8d7a292ec1c7e06c5b86d2ec99d26247",
@@ -11697,7 +11729,8 @@
       "7f147d3046fb17ca7ab35aedc993190a70fcc49b",
       "e3c6311301743f6378f74121a1aed368edd69c95",
       "f8659bb768d2bc721442c3e79e91d34be6a862e3",
-      "048b92eb607a563faf4cd0de75a30cad24e2570c"
+      "048b92eb607a563faf4cd0de75a30cad24e2570c",
+      "c9e2c049409a958bedeb6970046359ed8e71d10c"
     ],
     "Automattic/jetpack-boost-critical-css-gen": [
       "87d501b1c0c1839e26f5123f728bf2c92b6237b5",
@@ -12199,7 +12232,9 @@
       "bf622329997dfce0c9ca022d8f84e10fcff9d88b",
       "6b748e79dd034794a5fbab465c07145d1ecfff6a",
       "455498e052d28df9f7e9826173ff9282bde77a1d",
-      "338ad6050b6b44cca9ecd96f3d56ca2621d9e9b9"
+      "338ad6050b6b44cca9ecd96f3d56ca2621d9e9b9",
+      "8b198b984223095ce3e081b1cee6485ab93a3528",
+      "da0aea197b861f4caf8b6f0891a9a4205a51e2fc"
     ],
     "Automattic/jetpack-boost-score-api": [
       "8935dc7e5d665265700a2f2154d27b7ec734f333",
@@ -12508,7 +12543,8 @@
       "f5c0888827ecc79f222b773a259b6c4228f09bc7",
       "a401a159920337edd7dd9203b0dc3beff1290dde",
       "947d6b21fe40b5204a4b92f870a588ae755c3824",
-      "b11703201364692d9cf82810777ee9475be4103a"
+      "b11703201364692d9cf82810777ee9475be4103a",
+      "07c5841eb78e32c0c99f93f11b29dc43b37fc305"
     ],
     "Automattic/jetpack-compat": [
       "c371e2d647c0a7ab0c4ba3740c9f1e1772b840a7",
@@ -12631,7 +12667,8 @@
       "f0c4a36bdec426d6d7fe82bdcf47aeffc856fe7a",
       "0bc5fc586bc3921772e0b872feb5df4ad2dc7daa",
       "393fe57f2676ecb112bffd3a8ca56bbf9d3f92a5",
-      "b71fe7e0e56517312c57fdaf1cc719505fab7070"
+      "b71fe7e0e56517312c57fdaf1cc719505fab7070",
+      "3a82e9983682a0277a7222fbc1b04f1a1612e6e2"
     ],
     "Automattic/jetpack-composer-plugin": [
       "6d6c391c7185036dfb18274a07b7ebe99630c8a1",
@@ -12831,7 +12868,8 @@
       "d769ed53dc9b1a0ad2c1cb4ee0a2844e29094b2c",
       "eadfa65498ad60b4982f54b3c0061b62a6f05fc9",
       "a341e133570de4ef57727922d5b825cb616e2282",
-      "eb3428dcfe58a07ad4b5649fc762f556211c1746"
+      "eb3428dcfe58a07ad4b5649fc762f556211c1746",
+      "11d1604912902a335c1c75c11034a3486326d74f"
     ],
     "Automattic/jetpack-connection-js": [
       "3c7f5b54603eaf3daa1ab5765a54314d51609439",
@@ -12958,7 +12996,8 @@
       "7d0d014d45d2615a2542c72211c775958c852e48",
       "eaadd9d76f7d988e12605206a8357a80c65077c8",
       "b1e885225d32ae6fbdd46fa193b4c8e61f7d6bcb",
-      "9bb3be8291fce10bbf3af3db6a1238118273d464"
+      "9bb3be8291fce10bbf3af3db6a1238118273d464",
+      "01dae7d0d747f4cee2cc001fd14fab2403bf04df"
     ],
     "Automattic/jetpack-connection-ui": [
       "e8bd47419352bd2c9c2c55acbaa31cd36a3e4754",
@@ -13196,7 +13235,8 @@
       "092077ec7f042c749b4aa094d9cc8eed48ec92b2",
       "233fcebea66133f3da97ba58813ec90cc2493d75",
       "c440ff45df1b994b5a30fe46b86fb62d04422d68",
-      "d64d399b50091dcaa8d067d13679e810f7c5a9bc"
+      "d64d399b50091dcaa8d067d13679e810f7c5a9bc",
+      "9f1e2ab7ddffd993ee34599d5d9471db80913861"
     ],
     "Automattic/jetpack-external-connections": [
       "8b6a59dfbd2d7e81a86850db75c1f6575f9df731",
@@ -13274,7 +13314,8 @@
       "d13cd933d436c37fbcc7c4b92580f5c2220c3a71",
       "b7265463828449f9484ec9fded7b20956fcabcae",
       "de72b01349345a5e6e9ec2c1468258eef1032044",
-      "99cfa1735070f67ab901d05649046b1b50d2a859"
+      "99cfa1735070f67ab901d05649046b1b50d2a859",
+      "32b0ba7283efce854e79c7e112fad4417bc2f2ff"
     ],
     "Automattic/jetpack-external-media": [
       "e3824f3813b8482cc0a18488b39a9ccf665a4a33",
@@ -13376,7 +13417,8 @@
       "a76dde8ee5267e46ed13149f7d60725a72771546",
       "649fdde960ddfd5609dafd561865a23ace705384",
       "c67c6cce8d745d0c7633fdc7e57d5be4ea8890a1",
-      "5f8a8e259ee2f4df504d1fb9cbb3f788631a8257"
+      "5f8a8e259ee2f4df504d1fb9cbb3f788631a8257",
+      "318455cdcf3563338d4a59a2356d5d089a36a1c7"
     ],
     "Automattic/jetpack-feature-flags": [
       "b44ba7419d7910451f4b0c5d9ac3a47ac380897f",
@@ -13586,7 +13628,8 @@
       "2659f4819933f6d045e2baa0364ab0e3c309bfbb",
       "69da64993d06edbdc5ad005b904789f22a43c861",
       "32ae3cd6754e3f178295442062f0b2b97b0e2283",
-      "739f572aa287419ae118ab799fec8ad737ed3caf"
+      "739f572aa287419ae118ab799fec8ad737ed3caf",
+      "4e06be16105e47af1aea567b561fcb0b9c9680d8"
     ],
     "Automattic/jetpack-gh-testing": [
       "cd2e71a61cae12ec02f8ed8e8e97eada9b14cd51",
@@ -13713,7 +13756,8 @@
       "6918175df886dccf97edff40e8ede9d77d8a5a1c",
       "dc4bdf487b3c35601de677617821d62c07ec8749",
       "6049fe9fa95925274495a05aba7187710fd5d2c9",
-      "d634784944d9f4826cd04a97c0676f5bffdc0110"
+      "d634784944d9f4826cd04a97c0676f5bffdc0110",
+      "5707a1f24e00a17dffdddd6ae7c04d348e77fa12"
     ],
     "Automattic/jetpack-identity-crisis": [
       "48aede621d97d6a0166f486eceececb5f7f75768",
@@ -13878,7 +13922,8 @@
       "4282fe95c2bc9b7087404224282495e3ec75b78b",
       "9c9bb6a7356edb86532a7774c7102d4a989cf6d5",
       "04d106b8a55110ebd9d9c811ce799cc180887f9d",
-      "e271c54c9665267b64d5be27a79f31068063a14d"
+      "e271c54c9665267b64d5be27a79f31068063a14d",
+      "d6ea4297dd9a455c2efd536a530d83c27530dbf0"
     ],
     "Automattic/jetpack-inspect": [
       "33afa212396750284830554fab9d90e4fced9db9",
@@ -13978,7 +14023,8 @@
       "069041be155e2a154957b263e138587ce449a4eb",
       "ad7eb76e932764ec2df1fbccf01d40c258a67b13",
       "a75622213db0eb8ee9708a4775aa0eb7f73a427c",
-      "ee549c4d1809a1c3b93f05a225c75e08ae7d45bb"
+      "ee549c4d1809a1c3b93f05a225c75e08ae7d45bb",
+      "c89f0d713fffaf164d6e89588bee28a9aeb0bfa5"
     ],
     "Automattic/jetpack-jwt": [
       "4d3ad9a47a7f00799f65159e2085dcbbec37dce4",
@@ -14076,7 +14122,8 @@
       "0081067b26f309d42f71e59452de2010e3b13441",
       "5183e04ec1bc64457fafce044af27faccc44cec2",
       "8a739fbc418fff159a13c8c1fa0fb5d2c61dd35f",
-      "92812455a1c01fe46aeae16138004c9245d1e463"
+      "92812455a1c01fe46aeae16138004c9245d1e463",
+      "2d5131de9f97db01051ff0fffda48016d8ec7519"
     ],
     "Automattic/jetpack-licensing-api": [
       "b84dce1339be77402eb1a28d2a23792a593137d1",
@@ -14203,7 +14250,8 @@
       "5cd59a81ff582859899832f8acaf1693109dd66f",
       "7cb5324346e6fd69b310a642d02c95df01970a2a",
       "72e501e9ab63dbbfd78172f9bf879eb35cd90f8c",
-      "cc8a14cccf83fa8e4411d85d46a3d8b0ac6b4f66"
+      "cc8a14cccf83fa8e4411d85d46a3d8b0ac6b4f66",
+      "b73af531709a84af78b78b7a0aa7b6986aa05373"
     ],
     "Automattic/jetpack-menu-badges": [
       "d3456416fe0c7f987b6e804d1ac70356b85000e3",
@@ -14356,7 +14404,8 @@
       "4befcc79f0b51fc5c6de2f87577d222f354f46ea",
       "66e61534fe2507706c3bc22d9b0ece158add37f3",
       "ff13eac2a405a29ec0cdfd39223b8206ec9fd567",
-      "07bd5b9154b5a6a839c86d98998d1f6e023b4f2f"
+      "07bd5b9154b5a6a839c86d98998d1f6e023b4f2f",
+      "d9a265df6e758943a7a47dbfe1db19556b1a0b17"
     ],
     "Automattic/jetpack-monitor": [
       "6689c473aaf9d00e2fc6c1bbfde5fe03e0a3e150",
@@ -14402,7 +14451,8 @@
       "87965ec5305dbdd394fbf35da8c8c259510685e6",
       "7239e2ed155734bfcae74679d455dd03aba0b7cd",
       "91621d3c7ea1264a5b9d11eaa06701362f5cbf8a",
-      "d82f871f2ce8a03496253a7cedf0063a82c5aeb3"
+      "d82f871f2ce8a03496253a7cedf0063a82c5aeb3",
+      "1c8c911691c250cbe66bc22fbf50b2d7067aca06"
     ],
     "Automattic/jetpack-mu-wpcom": [
       "5b7f6c70f0b2fbb3634f4c466c48d991ba6a01e0",
@@ -14732,7 +14782,9 @@
       "9f6487514bb1e432efdb315375cf81c1e9aa5a22",
       "e158d165d2577c071e41c835e294b2cd717acfad",
       "b6de508cf2c996f7118d1d157c77384b73f9678c",
-      "e5986eb1105a6ae9133ddc1891f86ff9471ce185"
+      "e5986eb1105a6ae9133ddc1891f86ff9471ce185",
+      "08ce070500a495150b2104c461cd1d9699c2baf9",
+      "182a2d8df2208c9643934a74e8cf1669fc01ad6f"
     ],
     "Automattic/jetpack-mu-wpcom-plugin": [
       "cebc981b091207e7b47af1c4eb5a32e8b79b4185",
@@ -15199,7 +15251,9 @@
       "262e9614516c3ea5c992ce39f30b509835f3f506",
       "db13a01ad081a84df290b9d5ba2832914ae9548e",
       "914a2859f89491f57ee165bf869338a0636c0abf",
-      "35dfd58b804d9ea18fa0b980e0dacb547445f89a"
+      "35dfd58b804d9ea18fa0b980e0dacb547445f89a",
+      "d29ecd1dac8bcfcdaa17bcee10ed5ed232475484",
+      "51e4276905833f0099955670a5529d34a462e617"
     ],
     "Automattic/jetpack-my-jetpack": [
       "31f677ddec963627887034186d32b3cab83416ce",
@@ -15617,7 +15671,9 @@
       "fc661f07f2f2305c0fc1277ff98e7db44c8b35f3",
       "c36f88d1b9f6f12b4fd42397b2f726638c39c1b8",
       "67dc04fe49f24efd1c5bcc7452ab3480b17089d8",
-      "bcddf04db3089f43ace47e3dc0051f642a0229b6"
+      "bcddf04db3089f43ace47e3dc0051f642a0229b6",
+      "a5b15183fbf0ea54302627ed5e989c6897be8034",
+      "b61e07a726bf5f61dec77630b90e623948ab5d2c"
     ],
     "Automattic/jetpack-newsletter": [
       "b02724771013ceacb0fa89082a4e3811189b2ad3",
@@ -16016,7 +16072,10 @@
       "a56bdabe05fbc934f18d1195e627c36e52359ca1",
       "b1d716fbb377dddb66f482178931793d8139515c",
       "be99ca22df4acb015c9d61679f29c4af35b9895b",
-      "09a4e337933360eff1545a7505849b705ff872a1"
+      "09a4e337933360eff1545a7505849b705ff872a1",
+      "a6361f281e2a8e0501ad13bccda3b82edc1db0c5",
+      "f2393b81b2ff2189a1cd25f6294c93d9d4949335",
+      "3e94e8fdcca95eda15fc9e1aad6de4a44d39a120"
     ],
     "Automattic/jetpack-onboarding": [
       "06c6c51417b95d7b766ee5aad762769b9c208571",
@@ -16181,7 +16240,8 @@
       "3a90a8d7e9365206c9186c62fd5c693f80b6a6d6",
       "86759b5eb6082a865cb5cb8534c9edd297ac00e0",
       "ed20f2ea46cb90572847071c1fa61caa932d4db1",
-      "aebaa3dfe53523ae5054cac96fe04e98f0463203"
+      "aebaa3dfe53523ae5054cac96fe04e98f0463203",
+      "0b4ac2ec86a5d6572d6cdc0057a3f4e4e4a1da7e"
     ],
     "Automattic/jetpack-phan-plugins": [
       "20b27e608c05b9bd5e90b72486c797cfd44da3b1",
@@ -16264,7 +16324,8 @@
       "572b0251a30f1fe75b34b9e5c4c6f40cf923819f",
       "209ddfb5ce6fe12b034dd6387670d16e453bd377",
       "5a0fcb92515a06a7e61abd4db31b95dbc5cda395",
-      "cdf9dea60520a11c4b20d614c6f9af1faa178dd6"
+      "cdf9dea60520a11c4b20d614c6f9af1faa178dd6",
+      "070df4b5c1f1c9e3b10879b2b92dbbaac8c749bc"
     ],
     "Automattic/jetpack-plugin-deactivation": [
       "bd260e897dbd9e572ca87ce3ce2d751ba316e259",
@@ -16533,7 +16594,8 @@
       "e8a326282418f8e0b6f0026d77fed1d0796fefa9",
       "cda79ea08e80cb0d3694d9d41eac0ef5e2ceda9d",
       "cc623289a57239711afd2e795c26495d4f253ed3",
-      "b6222281438079c2438ab13f5b91f23a4d0abd6b"
+      "b6222281438079c2438ab13f5b91f23a4d0abd6b",
+      "9b5140e6cb380eeb1c8e41549814e37373e9bde7"
     ],
     "Automattic/jetpack-post-images": [
       "191a672b9c725014c6764ddd31533ef7cbcfc466"
@@ -16654,7 +16716,8 @@
       "76b1215f88a183cd70bc53e3f5c8f52ef322271f",
       "692b749fdfcb9ba5a30f4461e43a099abc57346e",
       "ae6151f4aace19e7d390f3756532ad207de01edf",
-      "35f6ea4a6bec83fdc9816ef4dfd2f555549efc23"
+      "35f6ea4a6bec83fdc9816ef4dfd2f555549efc23",
+      "ab61316504f0ef0bd17e9079969790235e2fe2f8"
     ],
     "Automattic/jetpack-premium-analytics": [
       "20b9952ecfdcb48d55e4a5a2960c13224403b860",
@@ -17076,7 +17139,9 @@
       "0388a322b9b61095b614ac7186a1c19053afb8df",
       "fe70bf213d1f4aad0bcfa89fa21266b96b6cc2a5",
       "f6bc537b18edfa30d20c4231ff3537bb02fd44b4",
-      "6babf8e076fb2596f472eab5150656718da22aa5"
+      "6babf8e076fb2596f472eab5150656718da22aa5",
+      "711743051ad4ddcd87714decea2f4a835520fa24",
+      "e5feb55c17289d37ab8b9f51c3aac5d6a34cf81f"
     ],
     "Automattic/jetpack-production": [
       "86defbf83896e5258cdcc7838582be237e2438b9",
@@ -17824,7 +17889,12 @@
       "5f87a0cb5910833f85a4b2cbc8443137c93f8d59",
       "774ba1bfc2f06d02e6bc4697a0a3cde3cff71647",
       "94c3a47d405c2343de3218662e257bcf65f70eff",
-      "0262222d043a0f249522d7b32016148e3c68bfe8"
+      "0262222d043a0f249522d7b32016148e3c68bfe8",
+      "a5e37303ede16f8fa6a38a63531425444c00aa76",
+      "d94285008515f40cb5b132c7f9a820b65ff38f49",
+      "b427fc02b7657a9e84822a5d3d3aad33172a537a",
+      "6c80cf0b9b484a5cdea072f16b48a9ec2b21c839",
+      "f014ead65a16be84d47c1d5393ead9abb2c1c3b3"
     ],
     "Automattic/jetpack-promote-posts": [
       "f420d3db07973371e8d3a2f67a413e319797f0e3",
@@ -18019,7 +18089,9 @@
       "e00110b5b74fafd0fb4f5794f017726a46e6aece",
       "5e4ced3349bba3206dc858caba8864089089f751",
       "194d29bb6861026c04ed087fe972bf7888359150",
-      "84494ccb948448c4bee848c91d29a39a39a57e44"
+      "84494ccb948448c4bee848c91d29a39a39a57e44",
+      "a1e06c06236ffa6dc1d231e815467292e106cde1",
+      "3eb64aeb7f03d62ee2a32d7dd1809dee24b08c07"
     ],
     "Automattic/jetpack-protect-models": [
       "d1af8c65aea38b32718bb4fc607bf4d606cc97a9",
@@ -18515,7 +18587,9 @@
       "3d699e473701992db0be742ee6f4da4fe2f1514c",
       "379137d14a0f6a23e77f8ca2903fc1668de90372",
       "0e8e8e0e4caa54293a97a22df90fbb1cb3805440",
-      "a69dcaadfd856cc1d61ecc423ff4d123e6d7a914"
+      "a69dcaadfd856cc1d61ecc423ff4d123e6d7a914",
+      "c638acb29c226cbad8e53c1cff84288fe91042d5",
+      "209e5a3f24ecb3a50b9c5970bb9e7461ab813d23"
     ],
     "Automattic/jetpack-protect-status": [
       "b644465307cc95837a181a4b04ea1fcf31e07f43",
@@ -18611,7 +18685,8 @@
       "3c9b23966df062f0223fcbd5aaa3883f5ec27e7c",
       "cf0f5ae589fa04e15242b7324a8e9c2126dd1dfe",
       "96d3607aaac8bd8fac7e497e87a5994f6f2db166",
-      "893c75e3645411b8063a59ee6ee0a09203ee24c7"
+      "893c75e3645411b8063a59ee6ee0a09203ee24c7",
+      "e92b8681fef68eb465cbdc45f3a3a613d0016ab3"
     ],
     "Automattic/jetpack-protect-ui": [
       "179ffbbdfda709c305f770133b099052e2a5456a"
@@ -18943,7 +19018,8 @@
       "cea93d0450de3e0f16c646a51125f7380a83b93f",
       "23cf1259bbb3c0908bcb6968a50093b36aa2f4e8",
       "656539fc6175718bc6852bd23a0a32717ea40f4c",
-      "ad29982fbd0b159716b2639c9c638f3dd3f5a18b"
+      "ad29982fbd0b159716b2639c9c638f3dd3f5a18b",
+      "d1d9ac931f559a757891f284347faca031bb1894"
     ],
     "Automattic/jetpack-publicize-components": [
       "2b968bea1774cf43edb81bcd9d345182ddbf586f",
@@ -19076,7 +19152,8 @@
       "5e164fab2d3fbbab7189c6ed299602f69177689a",
       "e47b2b846b058a3304032d56a6fb32f92b0dc13a",
       "726081ef0535e9b9df5382ae43cbab46e23b0f81",
-      "43035d71d35dccff5ac7990ec5e966120b67ed22"
+      "43035d71d35dccff5ac7990ec5e966120b67ed22",
+      "2035902570e4fb8a4db7507508fe16065bf07617"
     ],
     "Automattic/jetpack-scan": [
       "f20a408ed359761e12e081de07fbad35bd251886",
@@ -19159,7 +19236,9 @@
       "4bc7f9be1839a26382465503d28cd4df6dd6b909",
       "baee2394ff04685128f2fda74c10b548230755b6",
       "424e8350cc78616054abaedd8b446ce379f20fa2",
-      "af347c55601f319bd555a1f8065220be981172f3"
+      "af347c55601f319bd555a1f8065220be981172f3",
+      "c9b7951df4798c8d5e1243bcba0a673a67b286ca",
+      "9e23d0fe549e843a22382fe0779f2e8d90b4dea3"
     ],
     "Automattic/jetpack-scan-page": [
       "43e93392b86f7dc6f0401da02a44ee6ef2dc0ca2",
@@ -19462,7 +19541,10 @@
       "f36945f35d60a285ac289aa41b2366a008b1d95a",
       "a33c0ec01e5b24e86d853fbb5cb08bb883d40023",
       "f45728a3cc89f01b634e9c22b2ade02ed26488fb",
-      "828ba6638e00ac002cfd70d359b646f60c744730"
+      "828ba6638e00ac002cfd70d359b646f60c744730",
+      "5c8893ad66663de2d0b29d20a429dc33a6edf580",
+      "f43c22d213f6ce0bdb640e4534448d42df5ea5f5",
+      "beed2f0743fa131bd0a7fe18e159830049a527bb"
     ],
     "Automattic/jetpack-search-plugin": [
       "8185aa4adef5c47e97b07cb589ef42dd49965d86",
@@ -19952,7 +20034,10 @@
       "8123b85136fc75f6703d2814539871fa60e2b72e",
       "efcd33e1cddba10919af1907989c31b2fface42d",
       "89481106ed3bfcd8055ac9b1292545fe0e33e7b8",
-      "8bbf927ed7f3038781ee25d66c9caafc43b69f9c"
+      "8bbf927ed7f3038781ee25d66c9caafc43b69f9c",
+      "bc733b5833165b1b392cc9bdca9719b14fa4551c",
+      "60f409db6f32e672e53b10c175eebc8674eecc3d",
+      "417352a3471f1622aea06e82d5984fa9fd5a6c7b"
     ],
     "Automattic/jetpack-seo": [
       "b0cea67eaffe0ae2897b0be8ba47d6e7c0c60d7e",
@@ -20151,7 +20236,8 @@
       "5978377b283a351d382eeddc0c059bd596c18c81",
       "e711d8e46906f410c06043428b49d85e5616f919",
       "c7555e1097d657b7f8f2cc286c587f052cf2d540",
-      "378f30277f728e93de2503688eb6f13fdd18e399"
+      "378f30277f728e93de2503688eb6f13fdd18e399",
+      "f9c1cf1325e97660d9e5f6991898022fb2973742"
     ],
     "Automattic/jetpack-shared-extension-utils": [
       "5f7824e7fe1ff0e95a51e41ca6e88c05e3c162e0",
@@ -20254,7 +20340,8 @@
       "27384c9dd0109e3a0a359f82fe5e03b5a3afd1b9",
       "6a7fa5475eca51657dce7a634d1f0e2bd1d742bd",
       "2193ac7e0fd37bb20c1b3f2eaa1bd3edae3db2e7",
-      "9f676ebc3302b582ced37c7f6b406d2a453591fb"
+      "9f676ebc3302b582ced37c7f6b406d2a453591fb",
+      "f4dda714693e65ef2642eea8add36518abc73c8b"
     ],
     "Automattic/jetpack-shared-stores": [
       "19732955eea83561b2699a7a63a4dd3e4dc31bbf",
@@ -20424,7 +20511,8 @@
       "662228b7b6b87ed3ab4bf10ff977af83df5d5026",
       "31f438fa4dac4db8001cde095c328d2ca189547b",
       "0ea0399b4106791ea3942422fc239ff0cfd1dafe",
-      "6c584b13f69cc1a3b270c1f4b4b394bb3542128d"
+      "6c584b13f69cc1a3b270c1f4b4b394bb3542128d",
+      "e6cc01662502bce2340a329699f6faf7cbbdada3"
     ],
     "Automattic/jetpack-skeleton": [
       "82f126275c7c9d12250dff9330a67484f5a7cfc2",
@@ -20939,7 +21027,9 @@
       "5e89c1f8ba0e098e8b5d9fad2d9d3f315668cdca",
       "5ad68bf23665e2490a602c5edee9b98e3a145289",
       "e71bd25643c468d06efbce693c69356453da9a01",
-      "19aa870835d7b6cc0d539b9ff9897ffe7afef73d"
+      "19aa870835d7b6cc0d539b9ff9897ffe7afef73d",
+      "afd279cf822a65a567974e3e1cb6d12822ece74f",
+      "b0edbd8497a0f23285277409e7ef5ebe67c591de"
     ],
     "Automattic/jetpack-standards": [
       "2931912957fcd474e68ce8878746912421234de6",
@@ -21402,7 +21492,9 @@
       "628e2f577dee2dc62d8145c2460e77e0a625bef8",
       "a515e2558001455177bd4bc9cd8d691647013dcd",
       "e3786690ec2671f0416a03244e59f8db0198326c",
-      "0061c59d43cceba52910c6e2b7e66d2fd29b2fe7"
+      "0061c59d43cceba52910c6e2b7e66d2fd29b2fe7",
+      "3b7c4bd6ff5b591c02424ae414f34de2b9dce104",
+      "c81d32495204ccebbe9ffa5300c65a5b0b415387"
     ],
     "Automattic/jetpack-stats": [
       "540bff7090ef18459d0d389a575dcae1fad0bff9",
@@ -21509,7 +21601,9 @@
       "607eef38d7a841b90ac50aff49b6e64438cc280f",
       "c1efe6d73f344154608f043a04f65c310c68120f",
       "0dfa62185831cb7e72f62140a8cf3158059e590b",
-      "ba41b3925d5fc9f886640fb20ef388429c5a5f6b"
+      "ba41b3925d5fc9f886640fb20ef388429c5a5f6b",
+      "398500a1c7a89a324f16c7284254ed3e900d5307",
+      "8ca888df6a975fb4231bc4a017bdd84a8aba50c3"
     ],
     "Automattic/jetpack-stats-admin": [
       "f70e0d57ab08703fea9e90f161307a43a36ed23e",
@@ -21629,7 +21723,9 @@
       "af4805c3a1d678ecc4fc6496ca668a758ceb5e1f",
       "1dfda8c6b8d2768cb6b067830717dd2c0f1f5ba0",
       "9243e2e6f976b74564c8d29fcecd8a58e3e09f60",
-      "e419254064472e7597821521d0ef8203bfafe122"
+      "e419254064472e7597821521d0ef8203bfafe122",
+      "880b5443b23b7b3a6f576777daa68b45c597ea8d",
+      "62bbcbc245fd00e595a0b6fc27f96eac56a02dc2"
     ],
     "Automattic/jetpack-stats-plugin": [
       "1fa84bf0e117a820f90330df5bd7b2314c603a35",
@@ -22178,7 +22274,10 @@
       "f49aa950bcfb97983dbd985043a81b695f1126d7",
       "0bb84a5f17350bc287df6487f0e5caac16782a5d",
       "f0f3bc79551a11ae0b7fe93b53ae0b02dc751396",
-      "aa9b66d2f8cdb28accb2d309eb381d4089154be7"
+      "aa9b66d2f8cdb28accb2d309eb381d4089154be7",
+      "4fc7f459fd6f7657e167d8cf3800f7ca9da0565d",
+      "2fda44e162bcd3a754f7fd3d783abdebc014e90c",
+      "1ba58b1c577afe8234b00f0b30d3a6f3e36a30c8"
     ],
     "Automattic/jetpack-status": [
       "8ef3cf0db1845dabddc85def13c8ec4b0f5845a3",
@@ -22972,7 +23071,12 @@
       "71ffb60012f2b33bc229e2ec398f4c5da150d6d9",
       "c975876a99a611ffba08953edd54fc8a84723f97",
       "eacb2165d369db3658ea84fda3d1b0eb575a41b6",
-      "964c609bf40ebc306307d4192e4bd50c2754386f"
+      "964c609bf40ebc306307d4192e4bd50c2754386f",
+      "8c1fa6e16e0eff01f64d4838d71b8fb26284e0a4",
+      "c5a764c77c880c7566b9493836b542f4066e4736",
+      "4ad16080e3d1d266a5074982e5c4498198ae5da9",
+      "7630fc2d7befc885e393e1e831c640a48d258eab",
+      "d9e2b8ce51c58fa1eb82d6dea40d405f4c14335d"
     ],
     "Automattic/jetpack-stub-generator": [
       "ee6629c03dc8a66a94a06a374f14120195f5f74e",
@@ -23089,7 +23193,8 @@
       "3b88e59d1b7f77ae79c0170787c03a39091c41b1",
       "d53a9e3b051462f2d0a4b6499d4d9b4e6a3264d9",
       "8d91e0e61fb78840d84699c61f9bb450c3580bf2",
-      "58af6c28397b4e7bcabc95ba59a49e896a8fb44d"
+      "58af6c28397b4e7bcabc95ba59a49e896a8fb44d",
+      "660100f380c8be96cf9d3dceedb04d4b631b3e06"
     ],
     "Automattic/jetpack-terms-of-service": [
       "d8915f4f1a903597fabebca262fef21f39b6bd0b",
@@ -23177,7 +23282,8 @@
       "14dd01b7de4e5ee41baa5bceb774a1684e0f7c12",
       "8f691864bdf3348952ad61270b570f164dddb026",
       "7f1ec6a034ce2319164c7fc37c6b01b3d204ab96",
-      "0593a96aeaccf6b0f8f2bb866df9539bbbb5f79e"
+      "0593a96aeaccf6b0f8f2bb866df9539bbbb5f79e",
+      "174054b2435f347e3484d38842391e2b41c24e03"
     ],
     "Automattic/jetpack-videopress": [
       "e06b69c8bf3927c5750adc1c3c11186739d1f7e1",
@@ -23497,7 +23603,10 @@
       "9eab167a4cb4b2ef457f12479494eb212742a311",
       "acd5fc8840ee248fdc974da299d1b1617f47479e",
       "ea1f99522feae086786d0fb9a322014d1ea32017",
-      "191dd3d9853db985248c4427fd2fde5ce8ee73cc"
+      "191dd3d9853db985248c4427fd2fde5ce8ee73cc",
+      "9056c7611b377f62b614c81bde199cc62d875692",
+      "c9541bcf79a87c5acb5b21adb20b6c517d08fdf4",
+      "900cd30ccf45f5c427b9a01ac1388b64793717e6"
     ],
     "Automattic/jetpack-videopress-core": [
       "b2c44bcffc723cc2ea1faae2a6209a4f7d2212b1",
@@ -24017,7 +24126,10 @@
       "b3f02355095d60e541b7910ee68a436d7fcfb713",
       "0bfa68379e447efeb4f0a3c509729801f371be4e",
       "39dc12e62e478642c1664c54395022e2fc979303",
-      "67980ace354423165c935b160ab0095bb1149afd"
+      "67980ace354423165c935b160ab0095bb1149afd",
+      "bab77be17d798359744b266b2956fadf2aeb846b",
+      "739e028758dc1918b9e78bc3a154539d2dadd19d",
+      "ec018b6a694bb530d67b8c0cd1f1d211634e1892"
     ],
     "Automattic/jetpack-vscode": [
       "bb11a6693631fe1f64e4a78682ef3de4ce056ee0",
@@ -24108,7 +24220,9 @@
       "dc9226905d6ab837b97cfde94f95232ac80f1f45",
       "212c8ba31c4c35a99af7b5a80327c4ee8a10c104",
       "8a4f52d0bc96c2f0bf553b40547268b0253a81b3",
-      "bc6396aae980c5d5c2bc3a9b8bce0af321ee35f8"
+      "bc6396aae980c5d5c2bc3a9b8bce0af321ee35f8",
+      "99fb8fcc713c669074f4b04866c25f35206a98fc",
+      "a8368016dbb5aea1415fc22e84cdb16abbc46987"
     ],
     "Automattic/jetpack-whmcs-addon-module": [
       "5aa69c9c6066519596fed889866dfdd028b11289",
@@ -24296,7 +24410,8 @@
       "1b6a793038d3b6b0fdb53b6497cdb14c0097840d",
       "80e0f6c748460f81dbf0bae6b0fdbab0139b89e5",
       "685eff8fa5d68292a7ccbef66be25b0c48d8f3f9",
-      "7a84008e3b73b6f3b6d29d3ff6fa3d612f7e944b"
+      "7a84008e3b73b6f3b6d29d3ff6fa3d612f7e944b",
+      "1cb5fcbbdea7a1a95f5f59d31a0c430716f99157"
     ],
     "Automattic/jetpack-wordads": [
       "d8a7c4132a022bd940f0eefe9f8c1aebdca37a39",
@@ -24606,7 +24721,8 @@
       "0f44bc3cc4bf94894aa27b9b041e09654a01bb43",
       "9a34827db7095b44f960859257bd52b55e462dff",
       "6fc71c2e2cceb2b50a31ffcb10fb46b5e06adaba",
-      "23abf1c26c6fde9afa17f27be7bc7f7c9664b0d6"
+      "23abf1c26c6fde9afa17f27be7bc7f7c9664b0d6",
+      "ccf7c76acecadbf1d505afa9f10fc712d461b2fa"
     ],
     "Automattic/jetpack-yoast-promo": [
       "be9deab9ed3e0fdbf8c4a1fa97d223e80b5ec4c6",
@@ -28187,7 +28303,8 @@
       "6ace175684acd08ac97ed9013b3540db18d336fc",
       "53b445bc2843d0913e06002c9b9359cdbe96eb5b",
       "7d583faa067e5781b07402c4d94b12aee27900ce",
-      "07447d39e27c4eec65e2bb5be34db6d1482bd164"
+      "07447d39e27c4eec65e2bb5be34db6d1482bd164",
+      "1d8d109d82468f678a6be291238f3d7c5bd70a13"
     ],
     "Automattic/nginx-http-concat": [
       "0da030b86975ce8f990bbae246a0d7c93a20187d",
@@ -28842,7 +28959,8 @@
       "59f033cb75d2a2b4a7c8614f2c79266c1172e540",
       "4f9be89b351145e454caf9e9f42ec68184d46b3c",
       "e42066696701a3ce57d9968569fa40d804a54cd3",
-      "2490492bd22549b9064b1ee49a6eb028e88a6f10"
+      "2490492bd22549b9064b1ee49a6eb028e88a6f10",
+      "882aa775dd3a4833214974d8b302b5853f751e5a"
     ],
     "Automattic/paypal-payment-buttons-v2": [
       "c7778d6396401c0d366b00e49bbd2865bfd1d71f",
@@ -29327,7 +29445,8 @@
       "0e50c005f2df32eb8ae5f95858cd88139be7988c",
       "e1f1ac2017ac52497b4054cdfbe5259f530690b0",
       "98fc052d51dcc2290a142492093a1d519e4247a7",
-      "b3e32e3a64d818133180fbc86aed8be4c3bb7f49"
+      "b3e32e3a64d818133180fbc86aed8be4c3bb7f49",
+      "9df541582703d5ea2287551ae8a8da966ae38094"
     ],
     "Automattic/pocket-casts-client-dependencies": [
       "61a0756e8327b6244df04be26b36902d8685fd61",
@@ -29712,7 +29831,8 @@
       "edfdc063bb041e5124029810a2eacb065d9518d0",
       "b2af91ac3249db4770fad36b7aa821c7da8dc01e",
       "64843610cee9385d28d8c585df3d856e77f2e815",
-      "592344455c0ee7dbd80f5c16dfd0065000f88b4f"
+      "592344455c0ee7dbd80f5c16dfd0065000f88b4f",
+      "c66714442a1aeb62e141a7ea405a30ee6b140400"
     ],
     "Automattic/pocket-casts-ios-fingerprint": [
       "88abde829e54002e8d3a9428c7f0acce8fd72304",
@@ -30488,7 +30608,8 @@
       "c08a84031fb945d3aa85f48d7c9f4b4eaa2e5d4e",
       "1ac42928c2dbf27b7d5cc920a87dce0872fea663",
       "3a150a557d9ef8e75b50681f67b73686e6d359e5",
-      "dab94cc8868171e007dbb815a6ac55a495bda155"
+      "dab94cc8868171e007dbb815a6ac55a495bda155",
+      "eb44f263aa2bd2673613f2934befcfd5946e3007"
     ],
     "Automattic/scribe": [
       "ff335ecd03f40eab959b241f89d2a9013a696b73",
@@ -32704,7 +32825,12 @@
       "43b450a46630cfa49f2b75e2fbe04683d1ef8369",
       "acd333c5a7d296d75494dde49daf936254b30323",
       "3f34e98dc101f5017f191d05ef7cf0fb9e0110f7",
-      "7d0ae4825cb6bb94e2984d5a54db2abac3ea017e"
+      "7d0ae4825cb6bb94e2984d5a54db2abac3ea017e",
+      "81275c1c59a0adcfa910f9246617ae8b3e186519",
+      "e2ef31dcd1a9de61257281bda9d130b2a7bce163",
+      "ed7345d369e2271579fe5ab559bb20233bf4d438",
+      "e7e212307afb49362536851d5435842d79247148",
+      "56fd5f131edc47303b8fcc9db86ce9406c30826a"
     ],
     "Automattic/stats-agent-experiment": [
       "166d4bc6bb2ef5dbae048a343185a621738e0f14",
@@ -38190,7 +38316,12 @@
       "bd49a6e2cbbee289d88de827c4c209e034e05eed",
       "7894d1a978887c21f80b930d9db5c6afd2056d3a",
       "66c34a4c86156eed42410ccc54e7075f059fbe55",
-      "a3dfd924c69ff55254e86a17a215444db7e5ea06"
+      "a3dfd924c69ff55254e86a17a215444db7e5ea06",
+      "6cd39291ac082533d018b03445ab4034fdc8b1b9",
+      "7111aad1611e9dc3500e3f445c969d5c9a468e75",
+      "5bf8bdd60ecce4e7b22c67bce365dec274932cd6",
+      "7eb850867d51f7d43eac92f3ccef6677d240c924",
+      "80556562ecfbad9c8ce5dafddcc9b9eb7a00e8ea"
     ],
     "Automattic/wp-calypso-bootstrap": [
       "28a8ee926c867355a781a6865cfa3229455ccea4",
@@ -38362,7 +38493,9 @@
       "57ce3e41431a90d7bbeb6eb89be7d6c3a2562e5f",
       "f3726bf6b9ffbdc488c8679894b66182b722abd5",
       "e5fed042af03c50e97000dcedd04b12daad66fc3",
-      "9086313b8d87926ad7fbc9aef991d937626c84e6"
+      "9086313b8d87926ad7fbc9aef991d937626c84e6",
+      "fb0f73ba50290578715ac255e2222f03fb3e785b",
+      "5470feace78c6d7a5f16e031d2ed3a0abd1cdc89"
     ],
     "Automattic/wp-desktop": [
       "fbc9a3a711ea6138833ef05d672297a660b27021",
@@ -39230,7 +39363,10 @@
       "c0ebc697067c45d4e0328f888da88969f33672ef",
       "0424d270f51b8e0a25bf31efddfd3befa37449a9",
       "bc7eb425236b5c258e53a1dc7e7c064d243c79bb",
-      "a5afbe2e428bdef981ec7b5bd6a4c321cd465d53"
+      "a5afbe2e428bdef981ec7b5bd6a4c321cd465d53",
+      "9b54ba3f03547f46964269ef29f644e016e90121",
+      "620ccc2e673fc6308d85fb69f76e6fee81c1402f",
+      "1c3210b199830f84d00131bb445d237e5dc35920"
     ],
     "Automattic/wpcom-thumbnail-editor": [
       "7eb899217b00c2da031efa5cec7bf5337ecb31bd",
@@ -40398,7 +40534,8 @@
       "359549c0800d37125a92912a1a120e607dd377fa",
       "8045d3674d9711694d9775fc96b9ea3e83880cea",
       "9f7615b28f2335b5c801c8de7e856bb566a2d2c9",
-      "904ea49ca50f584002cdd2aae48b12509710a6f9"
+      "904ea49ca50f584002cdd2aae48b12509710a6f9",
+      "a79cbce05f5d3e1eabf52fb3d6e174b61c75de0b"
     ],
     "brave/brave-browser-snap": [
       "4cfe14b9bb1d4ba3a2d93e4486e6cd1b8da260fc",
@@ -40965,7 +41102,12 @@
       "f82a94253b1d5106b3d7c0304075080d0d4c70dd",
       "ff1a4b338c79ef5c6a2ec724bd6a94ca0a5c1307",
       "0c42768f8d4bf20e1937198c18c673941828215e",
-      "8df7bb079596fd51abe1ebc769d47c40e4c84e93"
+      "8df7bb079596fd51abe1ebc769d47c40e4c84e93",
+      "a2e23dd5c3c36f7813e2b14548686ce73cd7d200",
+      "4e4ddfa08d7efd6c067b53f0a46e867d84c8c9d1",
+      "8a40295f6608db23071759d750762fe1fd1297f8",
+      "edaf0335598dbf7829b7833d5dcd414ce727bb24",
+      "7fee0478a62684f38274de997246759e8ed88365"
     ],
     "brave/brave-core-crx-packager": [
       "79a7865bf77f3c3d08c79ba407961c802b4ec582",
@@ -41969,7 +42111,9 @@
       "e87d7aa45f8685414410ce1102fd3beaa5ce73fc",
       "7b421d5999d42c5afae86662a70b9d37438d936b",
       "1af60729b52b1cafec264fecf28c06c974cd9fbe",
-      "aa31f1ecc01575630fa416438f0319676e0ff379"
+      "aa31f1ecc01575630fa416438f0319676e0ff379",
+      "79e307ae55a7938f5c95f3355d11bfb09e4fd940",
+      "15901f4f4a175bb7690b34939b8fe2dab35cda64"
     ],
     "brave/brightray": [
       "d730b79e944b0342afd2968e60385a01e243872a",
@@ -43007,7 +43151,12 @@
       "d67342007b7a996b1b0318b69e3a0916ba2ff410",
       "1094056ceb0f2f25b3993e8890e168ba3314ece7",
       "388bdb256edb0b965724a47efa91fc71441c4643",
-      "df2fcde2e88eec144be9e79d3714e5cfbc5b352d"
+      "df2fcde2e88eec144be9e79d3714e5cfbc5b352d",
+      "bd30337fdb7e9fc1fa27449ce002dde2ddfbed44",
+      "733af4dbb34ed5ec1b9c40654d445abbf2faa986",
+      "7dce82af41d4e271300607d4e55665c589fc0b91",
+      "dd8ed2d6ca3c0b4279c6de71deab7892ee344ca1",
+      "8918ee2727245425f1a74b86b7a19058aadbd60d"
     ],
     "brave/chromium-releases": [
       "21ea0d3c72cbd02264b2d5096d2bd709fc802b20",
@@ -43716,7 +43865,9 @@
       "31bbfa43247b8777fd286b8863110f6a9ee04120",
       "114fd42ebcc5700b8684ea0b3e93e62fadf7ead8",
       "e9a821d210fec73adb17334708126fefeebd0501",
-      "6ab14428a9da74da6001a5697c397b31f359b3b0"
+      "6ab14428a9da74da6001a5697c397b31f359b3b0",
+      "3a684d0c5fe1687e9b269e7a23b453ae890840f0",
+      "866226d1e247e7932bfa5528d52aba97cd3b23dc"
     ],
     "brave/leo-local-models": [
       "852080fd51e3a55474d3f4c81fe19e7c6b6b026f",
@@ -44355,7 +44506,8 @@
       "7030fcb5024f188858cd65bea2324e5b9a0c4f42",
       "a99a6d5b4c617c8d9835d35ccaa0a688f71f90a1",
       "0b920811d45b1fdcc8813d22cb354996486bbe67",
-      "25848c9584f20eda19c45e2c010edadab3ebdde4"
+      "25848c9584f20eda19c45e2c010edadab3ebdde4",
+      "b5e368deb195f1a0006ba72ded486bfdd9d0c1c0"
     ],
     "brave/simplepadding": [
       "24b903fbdae70ef0d5487348dd7262238ccb373f",
@@ -44820,7 +44972,9 @@
       "15ed6ee85fa1e7fc5855cd8de6cc49ec07771c20",
       "af207ad189237ef2fb7297d7e26e718187436def",
       "4258a09f6c9d84761905913ecba98d274bc372c6",
-      "c1101ad8139fbab196ad9bfb16cbc6471bb3617c"
+      "c1101ad8139fbab196ad9bfb16cbc6471bb3617c",
+      "d8fce56118a73f6a12c5316ad649b32977ca0aff",
+      "046c85a5c1c20c72a75c0bef3c6592cf826c3cf4"
     ],
     "brave/wallet-standard-brave": [
       "6c7c19c59744ef3e61cfa483a2741be439996a4d",
