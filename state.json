@@ -6930,7 +6930,8 @@
       "5a0c5c27533499dab13c9c81e2adcaef80c8c596",
       "dcef1e94d168af2a107eadbd26b244efb18c5db1",
       "17574e6a3b15b69a21a730e238938575c113af0b",
-      "ffe41cc4fc0759c96d9ac4403871cd0d8a0f03ac"
+      "ffe41cc4fc0759c96d9ac4403871cd0d8a0f03ac",
+      "9ec58e8ce42974d9af1c586bd9afa2ff8884f957"
     ],
     "Automattic/dataviz-blocks": [
       "e0ec03b6a614ca85c5461b38bd8df8589c78fe9d",
@@ -33350,7 +33351,8 @@
       "5c1770102ca99f0a2b4aba8a8580975c3eb6ebc4",
       "06c4434f131d51f3dce4d3cb6b2a97b09ba9fc0a",
       "1a3b836762715812f8ed350b01c668655303013a",
-      "40a8808e82e250a77451230e90a45061a13b3cb0"
+      "40a8808e82e250a77451230e90a45061a13b3cb0",
+      "9970bc5bb86b4bafd195c8bf766a55849f379379"
     ],
     "Automattic/stats-agent-experiment": [
       "166d4bc6bb2ef5dbae048a343185a621738e0f14",
@@ -34213,7 +34215,12 @@
       "7f940193166d292ac98fa9839b4fbf89b71f1059",
       "41c4d757f0fbacfd0eb67934776d31ef69738ef1",
       "1a876a3ca0818bafd2a74c20037bf77cfb87feb4",
-      "200ec0dc85722139d3c87121d2b0e1c9c4b44b49"
+      "200ec0dc85722139d3c87121d2b0e1c9c4b44b49",
+      "69d1d53f4939b95c9a5eda4ec4916061f0d6697c",
+      "6c7ce1c133beb51e0cba9608b2aed96dabe39cbf",
+      "5b68111290990dd7174d07def1b45a4a42c17e4e",
+      "e76a3b6f2d27529c0f2aea44e0a9cdcfed959c4f",
+      "7f6dd11df59410dde9b51508e7b00f00e0efe9ad"
     ],
     "Automattic/studio-demo-site-companion": [
       "052cc68a7a098041bea00c0241b0407b5bc4b41e",
@@ -36494,7 +36501,12 @@
       "d4e7133ff369e26cb48e4cdb3fbac0d1f65693bb",
       "709d79f6a79125cdd2664dbf3ec9f58609981342",
       "e2276f00849e18f12bc964387beb555d9583cfe6",
-      "eb8f8dbe90f21bba642122a1e53ac84bdf66d752"
+      "eb8f8dbe90f21bba642122a1e53ac84bdf66d752",
+      "f073b6217a61881c95260cff0039bc011008c508",
+      "7ccb0f3c214d6905f0d1402d26a8351c28eb329d",
+      "d8d8312a9028cf07696e6172d458f2c0f2727948",
+      "fce071153986395f527259f06f0655164cd3c236",
+      "0eb9ccd1ecc9852c3e8cddc1cb2a211f77642b79"
     ],
     "Automattic/vip-support": [
       "d80b34829275d3445bb4aaec40a99e80c92cde39",
@@ -40693,7 +40705,8 @@
       "7492fb13de60448ccc3bad1787e780353a933552",
       "bb6f523cafa254fd2f2b34cb59424d0a4dcf5790",
       "209cf8f99c95215d27e55072d541f6db9e0396c4",
-      "fc951a9616df9dd7f1863e37e6160b90b8435c24"
+      "fc951a9616df9dd7f1863e37e6160b90b8435c24",
+      "55cca426c9f4ae39a7122e089dc2d51a38ad2408"
     ],
     "brave/adblock-rust-ffi": [
       "5382a0669bdbebaa9db740d74510c6e347fac27f",
@@ -41190,7 +41203,8 @@
       "e6c1685a22a030ebf0704714984dae8bbb166666",
       "a76f08cc36503cacd529c1dc2c75b5c771f537e8",
       "cee87fe9470520b8f858b3b9d8de15b65ba04144",
-      "0696e81a9933d802e476b6effedc1b332e128292"
+      "0696e81a9933d802e476b6effedc1b332e128292",
+      "a5806a1d9826dd20e23e2ac09de8b413130e768b"
     ],
     "brave/brave-browser-snap": [
       "4cfe14b9bb1d4ba3a2d93e4486e6cd1b8da260fc",
@@ -41784,7 +41798,10 @@
       "438c9624d4212ab36661f61b1a2a501553121bbe",
       "c5babb6c1cea93144b4f145b322a8925f4ef779a",
       "8e01dde4e49e757083a8e308536d7d17884fcf8c",
-      "a52aa49736e3e2f1ca5767ed83683fe3fff807c3"
+      "a52aa49736e3e2f1ca5767ed83683fe3fff807c3",
+      "732a95308cecf0b24b55916aaf244a28a9e23069",
+      "c76611c3223dc2efcdcc90eeec60216bdd2d6c6c",
+      "5416e231ec0d0b67ef77206373d6cbf61e6bb803"
     ],
     "brave/brave-core-crx-packager": [
       "79a7865bf77f3c3d08c79ba407961c802b4ec582",
@@ -43900,7 +43917,12 @@
       "bc2971302b7f8a229900dd4843ecfeb5a9a85083",
       "9395ede5b867d96b88c4cd998e7ef776b44e058c",
       "f6855463aa9a3b79ffb7ca434f57ce66d82974e0",
-      "fd89bafc0d736cb5b6e8ce93e8a0c0890cef74ce"
+      "fd89bafc0d736cb5b6e8ce93e8a0c0890cef74ce",
+      "495c4860b628e93d3c3138c7455416dfcd0fa1c4",
+      "d8e43d0f82690784322dc528ccd4138dcc1024dc",
+      "fdce9e392850831d7ff3fb0599126eecdabd78bd",
+      "915d633f10680921eac34e6d1f2e946298fc8881",
+      "8148847e1b82dd96f5f0e581cbe7d3291dd81957"
     ],
     "brave/chromium-releases": [
       "21ea0d3c72cbd02264b2d5096d2bd709fc802b20",
