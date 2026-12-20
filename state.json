@@ -3447,7 +3447,10 @@
       "d14151df903a033cf197a44351fcb724bb5d656a",
       "baa384a20c2cdc61cd10ba1d79dbbaaa284193cc",
       "4e2289eec83fab2b2a8c2da6209809471f1a3429",
-      "ef269c8626594f51b921bedcafb77b0c3cf50f78"
+      "ef269c8626594f51b921bedcafb77b0c3cf50f78",
+      "d1aa3e34c1c7bc0144eb5b9227006ceb703d103d",
+      "038cf11937bbe68e613ce15cf6918884cfb660b4",
+      "c189a892dcf5013cf9998dc423c6018ca149f4e7"
     ],
     "Automattic/blocks-engine-php-transformer": [
       "23cc29f2da29df5adf7863b71d713252bd232c46",
@@ -4473,7 +4476,10 @@
       "bf969b37e92e612195a5cbe85b96e81ba3cc4818",
       "de15dddc6061cc5758b2c4696affa5f6585bd2a1",
       "ff0ee30a56d5e7dd52ea31d67d8c79a0d729476e",
-      "3a3496ce021357fbfdd66cfbca1029cba24bebdb"
+      "3a3496ce021357fbfdd66cfbca1029cba24bebdb",
+      "a02ef7bcd62e9b47caec38dd8661877d1737c642",
+      "ea5abb7ca482064acb913083fdceb3c7a434b9dc",
+      "ecfded428389ff802413255eee5014dad6e9a1cf"
     ],
     "Automattic/blocks-everywhere": [
       "1857fcca96989bc58c57db05a70712c2dba0e0df",
@@ -6951,7 +6957,8 @@
       "13b5f7bef8ce6fd8206cb4a9c4018079bfac9db3",
       "41f68f71d980172f55c0a051de8dd035032a59b1",
       "0108a378cd50b53d43a238672403aacaa2a8b1d1",
-      "c77a55c293e8a39806d13a8adb8b1c7ae1a80a74"
+      "c77a55c293e8a39806d13a8adb8b1c7ae1a80a74",
+      "46f862c60f15aacab3c7e453a9dcdb83ad421ca0"
     ],
     "Automattic/dataviz-blocks": [
       "e0ec03b6a614ca85c5461b38bd8df8589c78fe9d",
@@ -33379,7 +33386,12 @@
       "e38f92a83d5b21cc874cc1180246cff29a50fa79",
       "4f623faf83e0c0f50ed721440a65da27269c4b2c",
       "61067a1d468a78f9b749065afe0a5991289c1c74",
-      "3fbf03c704ffc6be728d533ad5fa6ebcab185d9f"
+      "3fbf03c704ffc6be728d533ad5fa6ebcab185d9f",
+      "79b64f6ad4b111d9bdb5c26ea1887e8357e25e1b",
+      "7baa05428c96ffcaa30827baae73b7751c6ae820",
+      "9ad95d0da96ff2794728d74a2cd4ca548f9c01a2",
+      "01106bf070e47ff98c1eb8fd9bb38aee29170ad5",
+      "75e4edf748596f449d411747751efb6634a197d0"
     ],
     "Automattic/stats-agent-experiment": [
       "166d4bc6bb2ef5dbae048a343185a621738e0f14",
@@ -34252,7 +34264,8 @@
       "a4f6ffd14bd3f00ed7957b52fd1e9cbc7c46bed6",
       "6bfb6dde05dee6726fac29d825ef0b75b7878011",
       "09b2f2d70b3ed8f750840864b2cb26439e2f0a05",
-      "af4cdfcdf96ab39bf3edb27c2a8ca6b82ab3908f"
+      "af4cdfcdf96ab39bf3edb27c2a8ca6b82ab3908f",
+      "879f1a87058a099750686038737ae557ae1817b4"
     ],
     "Automattic/studio-demo-site-companion": [
       "052cc68a7a098041bea00c0241b0407b5bc4b41e",
@@ -40748,7 +40761,10 @@
       "bb6f523cafa254fd2f2b34cb59424d0a4dcf5790",
       "209cf8f99c95215d27e55072d541f6db9e0396c4",
       "fc951a9616df9dd7f1863e37e6160b90b8435c24",
-      "55cca426c9f4ae39a7122e089dc2d51a38ad2408"
+      "55cca426c9f4ae39a7122e089dc2d51a38ad2408",
+      "f66b4388805b59dec00e7486cbcbc97b424e70fb",
+      "d55b753d492c8b333b066d92ecc101e8779e6565",
+      "9f54c4b9a86600b89423e821f1166982ee2800f2"
     ],
     "brave/adblock-rust-ffi": [
       "5382a0669bdbebaa9db740d74510c6e347fac27f",
@@ -42881,7 +42897,9 @@
       "abdf34629131c14af714fe8d6717b7d7a157ac6e",
       "0905ff6537ede0f49d68e113b6335c17d631f981",
       "daf1099a9953c05bc4526dc166e0e1da8e1e98c8",
-      "eecf71b961dd3396fef5527d5ecbaa3d30924ff7"
+      "eecf71b961dd3396fef5527d5ecbaa3d30924ff7",
+      "8a7e13927d44137ad7073099d13c6bee8c5d79a1",
+      "c3c3b2b81dbaec7fe6fcb324199129df7b8340b3"
     ],
     "brave/brightray": [
       "d730b79e944b0342afd2968e60385a01e243872a",
@@ -43974,7 +43992,12 @@
       "5d853f71a694fa220fa2d4731effd6845e78ca38",
       "18d24d3bd419d7da792e1a148339b449b4ada213",
       "2fe4d01c2b1463720aaf85e6b76f5176ef3bffd8",
-      "d5773ed54c632f6bfdf4ab310669eaf43cefd851"
+      "d5773ed54c632f6bfdf4ab310669eaf43cefd851",
+      "fbfd808aef8f672505279a9f0b99da4acb4fbe50",
+      "79b2e715a8fafd5e623f01389cab8e9c634106d3",
+      "c9d41a5804c9649e2ffbc6209865471ee90f831e",
+      "4c34228750a46bf65310080201763eb003110ebf",
+      "760284f8b86f9adee5b70ab8db7d5db519822e1e"
     ],
     "brave/chromium-releases": [
       "21ea0d3c72cbd02264b2d5096d2bd709fc802b20",
@@ -51118,6 +51141,179 @@
       "ae0d973bfdc4c81f01bc1de81109bba33e148f41",
       "9ed5049f87536063efc62e9ba782621d39957c95",
       "a21f4160f71c29dbeea8f185965b85594f31ef2d"
+    ],
+    "hashicorp/terraform-google-boundary-enterprise-controller-hvd": [
+      "8e2e95ba3715208e14779bd6cbbb008c554e093c",
+      "bd3ed1ace67be5d35e96772259b73a1b0404ea72",
+      "8ce64056987e4f4520decf1ba49df95f9ea9ec58",
+      "07dc25d9757e96e75e804f151e055f999ae2b7fc",
+      "451f7c4d4da6a79865f315af618c0513043a7beb"
+    ],
+    "hashicorp/terraform-google-boundary-enterprise-worker-hvd": [
+      "16e8b585b23fa0dd71b49f3fbdf604e0da55a7c7",
+      "f32a4d9eecdf8af6502725516a6092170ff9291e",
+      "10881d20cbddeec7bc0faca80111230643e72f9a",
+      "85708ad003edab1a7a408f5ee9f03e389d49f0ba",
+      "4cd7eff49aaae590a7080c07d8ef30768a3f2fc4"
+    ],
+    "hashicorp/terraform-google-consul": [
+      "3dceef09400c9fbb5405a639cbb6f6bbdef23293",
+      "80baf011085e22859ba242213b0dd5da5a3e876c",
+      "3e9e79c07cc78d2d07e33f56635429d2b7b11f73",
+      "24607867d0b6dc51d128574f962be09d87898887",
+      "db28563d705b330aa863b57eda38081f123af13c"
+    ],
+    "hashicorp/terraform-google-consul-enterprise-hvd": [
+      "e41750b5489d5b8a2fd213acf413c2a7ea015962",
+      "395199a46b815d7b0cd4b7f654675e1288040c29",
+      "21c265f0ef701d66f313dadee0b5811092258625",
+      "b27de3a5395b07be4702bb34df92b70304de2865",
+      "e04c8228e423581a8e1bf56f3a44c92731ea3448"
+    ],
+    "hashicorp/terraform-google-nomad": [
+      "e18e04e49ca10e7505f9a073a00428c83efe1cf8",
+      "32bb685eec9011980ea99fed34772640b1bf0c83",
+      "b8aa36bcbea68624c922fd078c499677c8e80bc9",
+      "a8c78e1fddeea0f7f2f563953c0ff7b02870332d",
+      "5fbb682c946a5854655bf926e66dad0cd8977fb4"
+    ],
+    "hashicorp/terraform-google-nomad-enterprise-hvd": [
+      "167d54b9d56f45203432578975dda558b8900ded",
+      "821921942be9c8fb195ec2560d7695185e981ed5",
+      "464caf180d00c87126173800fbfca83139539012",
+      "1cbbdfbc44bafbc15ed5cb8ba7417e39b51a2f1a",
+      "5079e00d627f2321834027f66c68dc2cdbd640c4"
+    ],
+    "hashicorp/terraform-google-terraform-enterprise": [
+      "007f1006c3974263b31f068fb54f6122c90ea3f9",
+      "6e86a836bf79d8e8202f9f457360d56cd08f2305",
+      "1de8cf0e00eb606251e0fb6610519beeddb1299a",
+      "4439e143eaf7385c8e9df27ecc82d8b2fae2d4cc",
+      "a810597bfe02be34d4c287c12852c4b94a8019b9"
+    ],
+    "hashicorp/terraform-google-terraform-enterprise-gke-hvd": [
+      "24b4a63deb3fb2b25232793c8e8839281a6b40bd",
+      "2e388972ac5db36b8434d8275a405a3b8c18aa33",
+      "3efc12390a04d08e7a65399cdd7b5361d34dcd03",
+      "299392f23c9c0228ff79e63e38259b9fcc40998d",
+      "42c0c99da97905c574d05d198c86772c0c633720"
+    ],
+    "hashicorp/terraform-google-terraform-enterprise-hvd": [
+      "b6fef502bdb2165b11ea7c2fcc6418d1a4303b67",
+      "ec561a7eb33829a7b5f80d1ede8aa217e06d5f53",
+      "0517cc5b6422b70c8856fc01a23759d35b339e03",
+      "fbecfd3efcd454cbb6f4a9945826dc433a57c84f",
+      "65231b411ad510232a79f5f25e398380f5a64859"
+    ],
+    "hashicorp/terraform-google-vault": [
+      "01cac9c9c1dbfb12a745a910a1e61da091bb4dea",
+      "a1abac38bf186e3adbd4bbbb3122a9eed4f7faf2",
+      "4d3968f5ae2266e1dbec561fb9482b3814809586",
+      "45494f5a89729b5caeefc274ffb520f0be622326",
+      "30516a7a2ef05e6eca3b21cd518eea0287ee9986"
+    ],
+    "hashicorp/terraform-google-vault-enterprise-hvd": [
+      "77d523f48eb944af4613b12212f30faa53666739",
+      "443e7504c4abe2e156ae5ec2ac641ded73607fde",
+      "7bb437286df4118d2751f0b241545a9fb6f599e6",
+      "053307b8ba584d6fd9ca25e2f11e0be96abe7021",
+      "8a0d3a1162b9b5ab7976c85a5ef36671a7ffe347"
+    ],
+    "hashicorp/terraform-governance-demos": [
+      "e11bf24e12072b03ce11dc0f8661917ac5e528dc",
+      "b6321993a54a7ae2d68308ae3c796781490e3ba7",
+      "ef9ec4104e2215611d3ba8894f21618ebb93907a",
+      "bfe974f966f54c39cee048be09a0b3bf0ad2eabe",
+      "1e335be808c6551f4681afce6fe7d54cc0fbc842"
+    ],
+    "hashicorp/terraform-guides": [
+      "081835f17429b7bb9e39a8ca29c68eb0fecd8ce1",
+      "38d077a6da77fffe5f8469e992fe79a852339871",
+      "d237805ce8d0aa15a82b9538500fb118e1f2edb3",
+      "68efa5970052b54671f21aa099d859572749cc72",
+      "80ef649c47c589375109b1f45ec63abf3c2c1d3d"
+    ],
+    "hashicorp/terraform-helm": [
+      "3b4fccd344a7d7e441dd8a19a14827beb19941e0",
+      "13d704f5da20c5f64d1476ee24520f4004612d35",
+      "ba37b93f9a8771a8521a66b2377e8ea50c78ab86",
+      "b08961946e5100c08937849b92bf632f4e91b2dc",
+      "bd954ab46c414dea3d567a8b9dcf0f6d1b77d286"
+    ],
+    "hashicorp/terraform-hyok-setup-examples": [
+      "1f0eb81008ece50e839f77513f3b410ac5d9f391",
+      "a9300c9e1735b0f9d3c6a9409255f77348f02665",
+      "205dea00248525aada742942c1672c0cf8955c9a",
+      "b7ff34e53713e154c71d411633fd284088cd49c0",
+      "835ef710d0edbed0b434d314826fec5a99c219cf"
+    ],
+    "hashicorp/terraform-json": [
+      "cb0cd0b03a14166eeaf002118a20ac8f6f47f530",
+      "0dd93cdd7d296e852f3f410323766c491b3ef033",
+      "2f2e5b25c89fadc1f4e5ac9b0b2989ec77455016",
+      "8e3ae04ef8c6f41821b20a0fa37db14166cb6809",
+      "763c1225f048909daf586edef767ed894f913a19"
+    ],
+    "hashicorp/terraform-k8s": [
+      "2e491e952341f21b17b0a27f4dd5435c3b936f13",
+      "91cc9327f9e4556dbdda02de3523348e4939fdf1",
+      "acbfacd7557ef20279035ee2885da4b8dd233d47",
+      "fbd3eba90bdab7fb13b93a5df36797ee5bc249c0",
+      "ae9f205e25af71f60a37f3ab05e958554a844d8e"
+    ],
+    "hashicorp/terraform-kubernetes-terraform-cloud-operator": [
+      "6f392750aa288716055230aecad2bf5af6f9a7fa",
+      "e2a10fbdec1b476c16cb53b6b269be572fe86f21",
+      "9e576dc555db17840480e6311a0bbc66038db948",
+      "89dda3e792ac7223c9bb249d784c23862953484d",
+      "536bd5c7b6d9f24ffec0a8b5e24d4fbbb45e8848"
+    ],
+    "hashicorp/terraform-ls": [
+      "f77accd33fab2a1934f35f9a2ab2f94c300fee75",
+      "9e1be6cf021b6621cecd3af738e28db98b4f60c6",
+      "8a457406b4040c599d13b7e01f4fd04d5085c110",
+      "364770cb7b449a178dca9dd4d074a1f50621e46c",
+      "1fd24d133333dc9ab098c26dae74cc956ff9aa6c"
+    ],
+    "hashicorp/terraform-mcp-server": [
+      "5eceab4197f1baa9c3fecfbeb28c843d298c9c8d",
+      "5f7da38de3e0e905e5cf2e4b540b4ef4c380fd24",
+      "bb6744076a8f2f41b5a712f38fa9aecb9aa9b514",
+      "84377d3334a6aba92a3ed75174f123bf6dd328bc",
+      "1002cf4edbaccb7d22d3c5c8bb5a330044c1f43b"
+    ],
+    "hashicorp/terraform-migrate-utility": [
+      "6887e12c324cdc7998c7d3e2b8d5919483152a5d",
+      "1f62af7442b7639cae6ae54b609f8e9f73377ff7",
+      "fb09f021877aeb9b58935957e2d70cb17f21fcef",
+      "84d75a6135ee756a7e0df3016cb5e2d0b39ff33e",
+      "611e362be0828c7142d1bc5f72be3c2d00fa238c"
+    ],
+    "hashicorp/terraform-null-waypoint-template-starter": [
+      "4941d70852153efde46a2c10d1d6e9e8066dfca3",
+      "a73fc1ba892bddfcbb858fb3bb04487a048b6ee7",
+      "5ee42fcc3a96cc61d275cc6414a49e08e0f235d9",
+      "936360a5192e2f859d8f01119641e53d9b8f01c6",
+      "fa622aa1e65f69965812843ae6eb6c6000f96821"
+    ],
+    "hashicorp/terraform-plugin-codegen-framework": [
+      "8ff305591aa44659d9c226fbad75f480cd9a8e84",
+      "5067664038502b7e9b5a630989424a049566305b",
+      "cbeb4a1e0daa8e5c2ff35a3e1d77ae2350bebab4",
+      "008ca23234a4f5bb224660fd3cdb896b8516f9ed",
+      "4a7e3add8db227cf23c419e99c897a62e70861ab"
+    ],
+    "hashicorp/terraform-plugin-codegen-kubernetes": [
+      "cddb15f6bf93d46187335dabd129baa03f69626e",
+      "b5ef07af802a75f505def01d4045e6aabfbe0648",
+      "7f55d8b456464316eff74da5e4369509d5fa191a",
+      "51e5c0aa016a28f226a5f3154d90f6bd75bf2e26",
+      "7fdbfe9cf65d84dafd6676c6df719e9ef8b785b0"
+    ],
+    "hashicorp/terraform-plugin-codegen-openapi": [
+      "55b2a49774f094d0d8aff834bce5eabe9e8a7345",
+      "cb5cfbd18ac9e9e497e9986cbd2239d855936d01",
+      "3bb8151a29f7917a4a0feb89284264dc39cc71c0"
     ]
   }
 }
