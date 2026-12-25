@@ -1512,7 +1512,9 @@
       "3f29ce78346bef757ada7f127224d7db6b1f1d2b",
       "1b483f75e65adfbd71a721001ff7bcea69663606",
       "7e2c7179df279e027a8c37c3af31079625d21409",
-      "6bf6be196820b2d4dbcfe4093f6e93de594fec3a"
+      "6bf6be196820b2d4dbcfe4093f6e93de594fec3a",
+      "e94b993fc33499c78a6dd716f77ef1923e5277a4",
+      "e9be72da6e40b7155e5969db774f070368b0651a"
     ],
     "Automattic/agents-manager": [
       "cc34c7181adf68a6100b83919021c43f2919b428",
@@ -3645,7 +3647,12 @@
       "0a6695be47de3346b87ca5376bc39cb043fcad31",
       "be7d01378a05651f6e2ff9f938f360f6f4464368",
       "0eaa72c7205fa00c10a7309e9f082dc18d5057a2",
-      "2b7aca31a5c2360d1cfe1c1dd6b0780f3e077fdf"
+      "2b7aca31a5c2360d1cfe1c1dd6b0780f3e077fdf",
+      "4d7d642009e07445f35735cc17d66258bb66fa9a",
+      "c1683caa4b47118ae10db8345bc9f67409caff94",
+      "0ebcee080797da891b71cdf4dc3986c5ca230dc7",
+      "9886ca1587ce4aad9babd3b6c21c06f73dc2440a",
+      "1101b4577d58d7102b6bb9acf0f85242958cfb7f"
     ],
     "Automattic/blocks-engine-php-transformer": [
       "23cc29f2da29df5adf7863b71d713252bd232c46",
@@ -4769,7 +4776,12 @@
       "37bf001e8ffd4ca759deb958a4d0995da24416bc",
       "2301f9ffe76eb52e20488b3f895f0236cdcfef31",
       "2fb624b6a4cbf0e682cbeed5c8a8b08b546c14db",
-      "6ca8736e31b2c38ac5eaba7daa258d619de2fc14"
+      "6ca8736e31b2c38ac5eaba7daa258d619de2fc14",
+      "fd09f887439f1ccd966a0f25d662efdd563aea3e",
+      "afb12d02f85ce875d57c2f815490d5046238a12b",
+      "1aa09fc718f7059f5764e41ccb43cc37d18f9d06",
+      "01928b4d30cbdd98fbfd7be8e8b1bb1e1dff0ab3",
+      "1e29f0d8f64af0c3786ea665f8fd0fe28b5fe644"
     ],
     "Automattic/blocks-everywhere": [
       "1857fcca96989bc58c57db05a70712c2dba0e0df",
@@ -7406,7 +7418,12 @@
       "87f4341ef600acbb5c84cc1b4fab22cd93c5233b",
       "397cafdb655bd5dbf93632ec08a8794a9301fa70",
       "fde296d7cb1c5874c485e7a7fe5e18d4e66e1e43",
-      "257dd03be6c55ed4241be89c8ea2d178689cc41b"
+      "257dd03be6c55ed4241be89c8ea2d178689cc41b",
+      "1838da66e9c374a1b7319eccdc46324eb3c3f581",
+      "cf1032d0cfbd19d3ef27b94aea2cd19bb0764ac6",
+      "386c1d08f9d32fd4849b73dbeb29fc15b0dd5750",
+      "ec3498074b734035cd50490e161c23d934881eb1",
+      "391322b168c5306bdd6bd6d63d6feef7cd8a2417"
     ],
     "Automattic/dataviz-blocks": [
       "e0ec03b6a614ca85c5461b38bd8df8589c78fe9d",
@@ -9332,7 +9349,8 @@
       "56ee6ade9d9b107457d6a76d103d7e1f72ffd0a1",
       "89fad569015d95dddf69fe8ee1edee78c5c0c2ec",
       "4a9676b0f52bae471f569858d3eab7c98d47835d",
-      "7e1560bcdf3b3c1726cdaa17c16a76c3b831c0fa"
+      "7e1560bcdf3b3c1726cdaa17c16a76c3b831c0fa",
+      "ed9bf0c0c4df313b9b60d68b9f41959ebd3ee359"
     ],
     "Automattic/harper-obsidian-plugin": [
       "de5b305b94d83ac62b61ae81c1106092aa3876bf",
@@ -14029,7 +14047,8 @@
       "421438e0031b3ff8c5905ed806d69c549d6faf0a",
       "789d00c22f30937dac3eaf3db806c21f082d34cf",
       "73cfa2df9da0786cb2af3d280310102524fab2d4",
-      "ca624f4b3204754563f5fabfb9710ee4ee6346f2"
+      "ca624f4b3204754563f5fabfb9710ee4ee6346f2",
+      "76242b1c27137019761f90449a76b6794eff37af"
     ],
     "Automattic/jetpack-crm-api-docs": [
       "c2a53fd8d6de70f27c87bd15652ccacf0ecabd3f",
@@ -35051,7 +35070,12 @@
       "c13ac9e5ea978c0511f8df2453054fe2747811eb",
       "9d918129c3fed8b58bb903e36d9b600d905f5f31",
       "e7a8f6f0da6668009ec78f221020bb0ac6e3ecae",
-      "5c2707e251f4844a38f6517464967ac40ed44c6d"
+      "5c2707e251f4844a38f6517464967ac40ed44c6d",
+      "3f920d3e8cb77cabca5f0db56604916114b63a1f",
+      "6a6da1b51dbb1427aedba06fe8f66dc85be19334",
+      "40b28097cc85fb61fe0cbea210e062256c4561aa",
+      "bd47f4a4cafbb3db26021498be5fafcb52913828",
+      "224257b6d92dbf8bb08a68bd9d90881817fdf205"
     ],
     "Automattic/stats-agent-experiment": [
       "166d4bc6bb2ef5dbae048a343185a621738e0f14",
@@ -35987,7 +36011,9 @@
       "ff1f92095dc7d6d77da3da27b751bd533b48266e",
       "de86541e213a98c39f189e2143dfb420f3005dd5",
       "f3d27acae1420a83c572d2e901bd67422f3ea3f4",
-      "4b6d02b3b4561338dd6648b3ccb2844d7c2b2a56"
+      "4b6d02b3b4561338dd6648b3ccb2844d7c2b2a56",
+      "7fa31d7b343f62802eea1e968470366d0a20cd3b",
+      "cd054ec8d6358997a45eed3dbd9f6d12c3bbf847"
     ],
     "Automattic/studio-demo-site-companion": [
       "052cc68a7a098041bea00c0241b0407b5bc4b41e",
@@ -40923,7 +40949,12 @@
       "e25c0a4261f9e9d9f5e15cf96022639449230671",
       "3de1fcb794526ecae7d8d4fc7dccc0bcf696939b",
       "c6c19c1fc32b608231490dae2bfd6c0fc1d37142",
-      "a6096993192cea90ded776b697afcdbaf2d7e61f"
+      "a6096993192cea90ded776b697afcdbaf2d7e61f",
+      "f0cea23a1b96ea1bb187a71c9544f8e594756373",
+      "1b58cf0b154c15da86f3a9632baffe005f80a92b",
+      "c57746a3e8908e77df7c5dd40492c0d2f02de195",
+      "010528c88a1edfde36cdf1d44e961b2837dd47f3",
+      "07bb3e83090ea2762acfe8b1882c4a541cce8d69"
     ],
     "Automattic/wp-calypso-bootstrap": [
       "28a8ee926c867355a781a6865cfa3229455ccea4",
@@ -43283,7 +43314,8 @@
       "6ac73a206def195869bb90bc9ad4d34c3d823754",
       "dee8cb4f326eae60b74bc8379e1554b5566b8d70",
       "c017f38fb8680f7e8ffc3ac6c86f44fb5c81070a",
-      "69ca1a8ea1369b620dab24392edccb2b226f66c7"
+      "69ca1a8ea1369b620dab24392edccb2b226f66c7",
+      "635b04a84df43677ec38a603f95975c4854863eb"
     ],
     "brave/brave-browser-snap": [
       "4cfe14b9bb1d4ba3a2d93e4486e6cd1b8da260fc",
@@ -43928,7 +43960,8 @@
       "8d962fcfaa83b8ea752a28eecb358daaeb43664c",
       "7478c53953021540ee7fbe5e3fec1037900a4b67",
       "a9f1d9681426f342fbe03fa85e8aed6dcbfe8b2d",
-      "77d2124e5363818d17644eab25a524cacb8a4d17"
+      "77d2124e5363818d17644eab25a524cacb8a4d17",
+      "ea6d4a2d9991c5324e18e9edc3e387f61fb64f02"
     ],
     "brave/brave-core-crx-packager": [
       "79a7865bf77f3c3d08c79ba407961c802b4ec582",
@@ -45031,7 +45064,11 @@
       "191a3c0b151bb53f8e2909d91c1a74ca01efeaee",
       "af31ca32d981a2573edb6093c96390b0bf08e6ed",
       "580a65534c4b7d574ea9f8ad9a58fb04648ddd44",
-      "1ccf5829905cfef9ae724c1e5e78f778c3ab7a0f"
+      "1ccf5829905cfef9ae724c1e5e78f778c3ab7a0f",
+      "3e6154b6ba979a3b3269a9bd9b86b109425a57c4",
+      "e2eaff918a419348a56530646360ed00f8c812ed",
+      "b49697b618ef0787f3096960d1d4e4809532e20c",
+      "c7224ea1ee4bbe3e4d7b340aeb787d5e5f4b3e86"
     ],
     "brave/brightray": [
       "d730b79e944b0342afd2968e60385a01e243872a",
@@ -46225,7 +46262,12 @@
       "58a5c38c6e3313c95292d7de3305db9e37936a1c",
       "ddc12d9a836caf907d9e094f7606d38067ed27fc",
       "13262d1f1a8416486692dcb73ac7b8cfeefb99a6",
-      "48c401008e68b3adffc5a440af493558649ffb4a"
+      "48c401008e68b3adffc5a440af493558649ffb4a",
+      "373240156ff7167aff760dd6b4d78721e5f1e1ce",
+      "ecff7c8496ab313f1983abe5c7c763b7d465d8bc",
+      "73ff6cb72e3a36a84dfdc3a938315385b1b1762e",
+      "30204dec777a3ceef7e959778e4ddcb40c42c901",
+      "012e5a1aa2088a0920767fda574acd09418abe8c"
     ],
     "brave/chromium-releases": [
       "21ea0d3c72cbd02264b2d5096d2bd709fc802b20",
@@ -47241,7 +47283,8 @@
       "0d0306e2f738d2de4d8cb270ad411257c81d3c10",
       "90db6f11187a1fa10b298def6466b0a77113fbe4",
       "3c78eb778ac53a2eef1ec3699ec4328f39f7c418",
-      "fa97b13fb0a3bdcf91a78224721a54365f0e9daa"
+      "fa97b13fb0a3bdcf91a78224721a54365f0e9daa",
+      "8bc4c5b1d4ca9aeb4a464fe458d5a3d1554503df"
     ],
     "brave/omaha-build": [
       "d231538fe50113a23b65183605f21398af71e53d",
